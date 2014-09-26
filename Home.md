@@ -1,5 +1,19 @@
-Wellcome to Graphene!
-
+#Graphene (alpha)#
+Graphene framework allows you to create Action Oriented REST services with more less lines of code, like this:
+```PHP
+class HelloWorld extends Action{
+	public function run ()
+	{
+		$this->sendMessage('Hello world');
+	}
+}
+```
+##Creating Graphene project##
+1. Download Graphene as ZIP file and extract content into your project root.
+2. If you running apache server, change filename of `htaccess.txt` to `.htaccess` it will enable apache url rewriting module.
+3. Edit configuration file.
+4. Check if you are ready to go on `yourProject.address/_system/status` on your browser.
+5. Enjoy creating your first module!
 
 ##First Configuration##
 Open `Graphene/configs` folder and edit `settings.xml` file
