@@ -1,4 +1,3 @@
-#Graphene (alpha)#
 Graphene framework allows you to create Action Oriented REST services with more less lines of code, like this:
 ```PHP
 class HelloWorld extends Action{
