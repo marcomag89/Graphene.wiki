@@ -28,17 +28,15 @@ Every module needs action for work.
 ###Action manifest
 as first thing we must declare new action `HELLO_WORLD` into `manifest.xml` of just created module, adding a child node of `<module>` node, so:
 ```XML
-<module>
-   ...
+<actions>
    <action>
 	<name>HELLO_WORLD</name>
 	<query>hello</query>
 	<requestMethod>GET</requestMethod>
-	<handler>HelloWorld</handler>
+	<handler>tutorials\HelloWorld</handler>
 	<handlerFile>helloWorld_actions/HelloWorld.php</handlerFile>
    </action>
-   ...
-</module>
+</actions>
 ```
 this action will be called at `yourapp.domain/examples/hello` with `GET` method.
 ###Action handler
@@ -60,6 +58,8 @@ class HelloWorld extends Action{
 now, we have created first action at `yourapp.domain/examples/hello` with `GET` method.
 ```JSON
 {
- "message":"hello world"
+    "Message": {
+        "message": "Hello world"
+    }
 }
 ```
