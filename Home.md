@@ -15,7 +15,7 @@ class HelloWorld extends Action{
 5. Enjoy creating your first module!
 
 ##First Configuration##
-Open `Graphene/configs` folder and edit `settings.xml` file
+Edit `settings.xml` file in your include root
 ```XML
 <graphene>
 	<debug>false</debug>
