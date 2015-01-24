@@ -9,8 +9,8 @@ Create a file into directory named `manifest.xml` and edit it so:
 <module v="0.0.1.0">
    <info
       version    = "0.0.0.1"
-      name       = "com.graphene.system"
-      namespace  = "system"
+      name       = "com.appexample.examples"
+      namespace  = "examples"
       author     = "Name Surname [your@mail.com]"
       support    = "yoursupportaddress.com"
     />
