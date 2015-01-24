@@ -40,7 +40,7 @@ Edit `settings.xml` file in your include root
 <b>StorageDriver</b> is a name of database driver. Is now supported mySql for native storage
 
 ##Ready to go##
-Before starting your project, `check your_project.addr/system/status`. 
+Before starting your project, check `your_project.addr/system/status`. 
 If you have message like this:
 ```JSON
 {
