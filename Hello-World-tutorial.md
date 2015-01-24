@@ -6,18 +6,15 @@ Create a directory named `tutorials` into `modules` folders.
 Create a file into directory named `manifest.xml` and edit it so:
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
-<module v="0.0.0.1">
-	<info>
-		<version>0.0.0.1</version>
-		<name>com.graphene.examples</name>
-		<authorName>Your Name</authorName>
-		<authorEmail>your@mail.com</authorEmail>
-		<support>www.graphene-examples.com</support>
-	</info>
-	<namespace>examples</namespace>
-	<domain>examples</domain>
-	<doc>doc/examplesDoc.xml</doc>
-	<beansPath>beans</beansPath>
+<module v="0.0.1.0">
+   <info
+      version    = "0.0.0.1"
+      name       = "com.graphene.system"
+      namespace  = "system"
+      author     = "Name Surname [your@mail.com]"
+      support    = "yoursupportaddress.com"
+    />
+   <!-- see step 2 -->
 </module>
 ```
 we have crated a module with domain `yourapp.domain/examples/`.
@@ -28,15 +25,7 @@ Every module needs action for work.
 ###Action manifest
 as first thing we must declare new action `HELLO_WORLD` into `manifest.xml` of just created module, adding a child node of `<module>` node, so:
 ```XML
-<actions>
-   <action>
-	<name>HELLO_WORLD</name>
-	<query>hello</query>
-	<requestMethod>GET</requestMethod>
-	<handler>tutorials\HelloWorld</handler>
-	<handlerFile>helloWorld_actions/HelloWorld.php</handlerFile>
-   </action>
-</actions>
+<action method="get" query="hello"  name="HELLO_WORLD"  handler="HelloWorld@helloWorld_actions/HelloWorld.php" />	
 ```
 this action will be called at `yourapp.domain/examples/hello` with `GET` method.
 ###Action handler
