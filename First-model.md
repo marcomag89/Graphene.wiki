@@ -18,12 +18,12 @@ use Graphene\models\Bean;            // Declaring use of Graphene Bean model
 class Post extends Bean{             // Extend Graphene Bean model
    public function defineStruct(){   // This function returns your bean structure 
      return array(
-	   'title' => Bean::STRING. Bean::NOT_NULL. Bean::NOT_EMPTY,
-	   'text'  => Bean::STRING. Bean::NOT_NULL. Bean::NOT_EMPTY,
+	   'title' => Bean::STRING,
+	   'text'  => Bean::STRING,
            'author'=> array(
-                          'name'     => Bean::STRING. Bean::NOT_NULL. Bean::NOT_EMPTY,
-	                  'surname'  => Bean::STRING. Bean::NOT_NULL. Bean::NOT_EMPTY,
-                       )
+                   'name'     => Bean::STRING,
+	            'surname'  => Bean::STRING
+                 )
      )
    }
 }
