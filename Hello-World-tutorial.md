@@ -6,13 +6,13 @@ Create a directory named `tutorials` into `modules` folders.
 Create a file into directory named `manifest.xml` and edit it so:
 ```JSON
 {
-    "v": "0.1.1",
+    "v" :  "0.1.1",
     "info": {
-        "version": "0.0.0.1",
-        "name": "com.appexample.examples",
-        "namespace": "examples",
-        "author": "Name Surname [your@mail.com]",
-        "support": "yourmodulesupport.com"
+        "version"   : "0.0.0.1",
+        "name"      : "com.appexample.examples",
+        "namespace" : "examples",
+        "author"    : "Name Surname [your@mail.com]",
+        "support"   : "yourmodulesupport.com"
     },
     "actions": [...]
 }
@@ -25,12 +25,12 @@ Every module needs action for work.
 ###Action manifest
 as first thing we must declare new action `HELLO_WORLD` into `manifest.json` of just created module, adding a child nodes of `action` node, so:
 ```JSON
-        {
-            "method": "get",
-            "query": "hello",
-            "name": "HELLO_WORLD",
-            "handler": "HelloWorld@helloWorld_actions/HelloWorld.php"
-        }	
+{
+  "method"  : "get",
+  "query"   : "hello",
+  "name"    : "HELLO_WORLD",
+  "handler" : "HelloWorld@helloWorld_actions/HelloWorld.php"
+}	
 ```
 this action will be called at `yourapp.com/examples/hello` with `GET` method.
 ###Action handler
