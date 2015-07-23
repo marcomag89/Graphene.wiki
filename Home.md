@@ -15,32 +15,35 @@ class HelloWorld extends Action{
 5. Enjoy creating your first module!
 
 ##First Configuration##
-Edit `settings.xml` file in your include root
-```XML
-<graphene>
-	<debug>false</debug>
-	<showLog>false</showLog>
-	<baseUrl>Graphene</baseUrl>
-	<moduleurl>modules</moduleurl>
-	<syntax>JSON</syntax>
-	<appname>your_app_name</appname>
-	<approot>root_of_your_app</approot>
-	<localhost>Host_of_your_production_server</localhost>
-	<storageDriver>CrudMySql</storageDriver>
-	<storageConfig>
-		<type>mysql</type>
-		<host>db_Host</host>
-		<dbName>db_name</dbName>
-		<prefix>tables_prefix</prefix>
-		<username>db_usernale</username>
-		<password>db_password</password>
-	</storageConfig>
-</graphene>
+Edit `settings.json` file in your include root
+```JSON
+{
+  "debug"        : false,
+  "frameworkDir" : "",
+  "modulesUrl"   : "modules",
+  "appName"      : "your_app_name",
+  "localhost"    : "yourapp.com",
+  "storageConfig" : {
+    "driver"    : "CrudMySql",
+    "type"      : "mysql",
+    "dbName"    : "yourapp_db",
+    "prefix"    : "tables_prefix",
+    "username"  : "root",
+    "password"  : "mysql"
+  },
+
+  "log" : {
+    "all"      : "logs/graphene.log",
+    "requests" : "logs/requests.log",
+    "errors"   : "logs/errors.log",
+    "debug"    : "logs/debug.log"
+  }
+}
 ```
-<b>StorageDriver</b> is a name of database driver. Is now supported mySql for native storage
+<b>StorageDriver</b> is a name of database driver. Is now supported only mySql for native storage
 
 ##Ready to go##
-Before starting your project, check `your_project.addr/system/status`. 
+Before starting your project, check `yourapp.com/system/status`. 
 If you have message like this:
 ```JSON
 {
