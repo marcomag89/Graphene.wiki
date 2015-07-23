@@ -1,6 +1,6 @@
 In this tutorial we will create a new module named `tutorials`. This module contains part of the exercises that we will see in the various tutorial.
 ## Creating tutorial module
-Every module is placed into a dedicated directory inside a module directory generally named `modules` into the root. You can change modules directory changing `settings.json` file, changing `<modulesUrl>` entry.
+Every module is placed into a dedicated directory inside a module directory generally named `modules` into the root. You can change modules directory changing `settings.json` file, changing `modulesUrl` entry.
 ###Folders and manifest
 Create a directory named `tutorials` into `modules` folders.
 Create a file into directory named `manifest.json` and edit it so:
