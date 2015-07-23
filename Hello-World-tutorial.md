@@ -4,18 +4,18 @@ Every module is placed into a dedicated directory inside a module directory gene
 ###Folders and manifest
 Create a directory named `tutorials` into `modules` folders.
 Create a file into directory named `manifest.xml` and edit it so:
-```XML
-<?xml version="1.0" encoding="UTF-8"?>
-<module v="0.0.1.0">
-   <info
-      version    = "0.0.0.1"
-      name       = "com.appexample.examples"
-      namespace  = "examples"
-      author     = "Name Surname [your@mail.com]"
-      support    = "yoursupportaddress.com"
-    />
-   <!-- see step 2 -->
-</module>
+```JSON
+{
+    "v": "0.1.1",
+    "info": {
+        "version": "0.0.0.1",
+        "name": "com.appexample.examples",
+        "namespace": "examples",
+        "author": "Name Surname [your@mail.com]",
+        "support": "yourmodulesupport.com"
+    },
+    "actions": [...]
+}
 ```
 we have crated a module with domain `yourapp.domain/examples/`.
 
@@ -23,18 +23,23 @@ for more information of `manifest.xml` file, you can see manifest specification 
 ##Adding action
 Every module needs action for work.
 ###Action manifest
-as first thing we must declare new action `HELLO_WORLD` into `manifest.xml` of just created module, adding a child node of `<module>` node, so:
-```XML
-<action method="get" query="hello"  name="HELLO_WORLD"  handler="HelloWorld@helloWorld_actions/HelloWorld.php" />	
+as first thing we must declare new action `HELLO_WORLD` into `manifest.json` of just created module, adding a child nodes of `action` node, so:
+```JSON
+        {
+            "method": "get",
+            "query": "hello",
+            "name": "HELLO_WORLD",
+            "handler": "HelloWorld@helloWorld_actions/HelloWorld.php"
+        }	
 ```
-this action will be called at `yourapp.domain/examples/hello` with `GET` method.
+this action will be called at `yourapp.com/examples/hello` with `GET` method.
 ###Action handler
 into the manifest we are declared `HELLO_WORLD` action handler has contained into `helloWorld_actions/HelloWorld.php` file with class named `HelloWorld`.
 
-Then let's create file and directory **inside module root**
+Then let's create file and directory **inside modules root path**
 **File `helloWorld_actions/HelloWorld.php`**
 ```PHP
-namespace examples;
+namespace examples; //must be the same of module, defined into manifest.json file
 use Graphene\controllers\Action;
 
 class HelloWorld extends Action{
@@ -44,7 +49,9 @@ class HelloWorld extends Action{
     }
 }
 ```
-now, we have created first action at `yourapp.domain/examples/hello` with `GET` method.
+
+now, we have created first action at `yourapp.com/examples/hello` with `GET` method.
+
 ```JSON
 {
     "Message": {
