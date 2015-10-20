@@ -4,12 +4,12 @@ Create `settings.json` file into your project root pairs to Graphene folder and 
 ```JSON
 {
   "debug"        : false,
+  "baseUrl"      : "",
   "frameworkDir" : "",
   "modulesUrl"   : "modules",
   "appName"      : "Graphene",
-  "localhost"    : "",
   "storageConfig" : {
-    "driver"    : "CrudMySql",
+    "driver"    : "CrudMySql2",
     "type"      : "mysql",
     "dbName"    : "graphene_db",
     "prefix"    : "gdb",
