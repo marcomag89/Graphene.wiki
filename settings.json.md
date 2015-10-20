@@ -20,6 +20,7 @@ Create `settings.json` file into your project root pairs to Graphene folder and 
   "log" : {
     "all"      : "logs/graphene.log",
     "requests" : "logs/requests.log",
+    "warnings" : "logs/warnings.log",
     "errors"   : "logs/errors.log",
     "debug"    : "logs/debug.log"
   }
